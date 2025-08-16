@@ -1,0 +1,18 @@
+{
+  "servers": {
+    "brave-search": {
+      "command": "npx",
+      "args": ["-y", "@modelcontextprotocol/server-brave-search"],
+      "env": {
+        "BRAVE_API_KEY": "BSAm-H9rd9AyMm4oC_7jjYJ439RdV-G"
+      }
+    },
+    "perplexity-ask": {
+      "command": "npx",
+      "args": ["-y", "@modelcontextprotocol/server-perplexity"],
+      "env": {
+        "PERPLEXITY_API_KEY": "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"
+      }
+    }
+  }
+}
